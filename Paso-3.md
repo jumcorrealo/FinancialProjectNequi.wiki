@@ -11,7 +11,17 @@ El siguiente modelo es un híbrido entre Relacional y Dimensional. El modelo Rel
 ### Justificación de tecnologías
 
 1. Fuentes:
-- Yahoo Finance es una fuente conocida y confiable para la extracción de datos financieros
+- Yahoo Finance es una fuente conocida y confiable para la extracción de datos financieros, y su capa gratuita ofrece la ventana necesaria para los datos requeridos
+
+2. EC2:
+- Amazon EC2 es una herramienta flexible que permite la ejecución de scripts de python, lenguaje con el que se realizaron la mayoría de tareas propuestas, es por ello que es una elexión confiable, además el uso de crontab permite programar ejecuciones, esto es necesario al momento de estar obteniendo datos financieros en tiempo real.
+- También generé los procesos de ETL en Python, por lo que esta única instancia fue suficiente para todas las tareas propuestas en el ejercicio
+
+3. PostgreSQL RDS:
+- RDS es un servicio que tiene gran cohesión con EC2, además el uso de PostgreSQL asegura un gran rendimiento e integridad de los datos.
+
+4. Redshift
+- Es un servicio diseñado para el análisis de grandes volúmenes de datos, y teniendo en cuenta la escalabilidad posterior del proyecto, y el enfoque al análisi del mismo, me pareció una decisión optima.
 
 
 ### Frecuencia de actualización

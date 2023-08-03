@@ -5,9 +5,9 @@ El proyecto tiene como objetivo dar data de trading para propósitos de análisi
 
 ## Preguntas de valor
 
-Hay muchas preguntas que se pueden realizar con esta data, entre ellas se me ocurren:
+Hay muchas preguntas que se pueden realizar con esta data, algunas de ellas pueden ser:
 1. ¿Qué acciones han tenido mejor rendimiento porcentual en lo que lleva de año?
-2. ¿Qué indices son los que mejor rendimiento tienen?
+2. ¿Qué índices son los que mejor rendimiento tienen?
 3. ¿Cuáles son las acciones más estables en el mercado?
 4. ¿Cuál es el mercado con más crecimiento en una ventana de tiempo?
 

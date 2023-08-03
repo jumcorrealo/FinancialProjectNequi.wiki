@@ -7,4 +7,4 @@
    - Contiene EDA que contiene las sugerencias de limpieza
 3. [Definir el modelo de datos](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Paso-3)
 
-4. [Ejecutar la ETL]()
+4. [Ejecutar la ETL](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Paso-4)

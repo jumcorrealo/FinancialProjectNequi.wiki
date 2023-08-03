@@ -9,7 +9,7 @@ El siguiente modelo es un hibrido entre Relacional y Dimensional. El modelo Rela
 ### Arquitectura
 ![AWS Arquitectura](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/Documentation/Arquitectura.PNG)
 
-###Frecuencia de actualización
+### Frecuencia de actualización
 
 Se plantea una frecuencia diaria de actualización en la tabla tbTradingHistoric desde la API, ya que los datos de trading se actualizan al cierre de bolsa.
 

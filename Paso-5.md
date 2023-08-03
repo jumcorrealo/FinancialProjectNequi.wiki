@@ -1,7 +1,7 @@
 - [Regresar](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Home)
 ## Objetivo
 
-El proyecto tiene como objetivo, dar data de trading para propósitos de análisis, esto puede ayudar a tareas de distribución de cartera o tareas de desiciones económicas en torno a los datos arrojados. También se puede usar la data para entrenar modelos o usar algoritmos preexistentes, así pues, el modelo planteado se centra en la rapida consulta de los datos.
+El proyecto tiene como objetivo, dar data de trading para propósitos de análisis, esto puede ayudar a tareas de distribución de cartera o tareas de decisiones económicas en torno a los datos arrojados. También se puede usar la data para entrenar modelos o usar algoritmos preexistentes, así pues, el modelo planteado se centra en la rapida consulta de los datos.
 
 ## Preguntas de valor
 
@@ -13,7 +13,7 @@ Hay muchas preguntas que se pueden realizar con esta data, entre ellas se me ocu
 
 ## Justificación al modelo
 
-Un modelo dimensional tiene gran ventaja al momento de realizar consultas, el tiempo de respuesta en problemas de trading es fundamental a la hora de tomar desiciones precisas y rápidas, nobstante también hay que tener en cuenta la capacidad de la base de datos, y una parte relacional en el mismo es necesaria para manejar grandes volúmenes de datos.
+Un modelo dimensional tiene gran ventaja al momento de realizar consultas, el tiempo de respuesta en problemas de trading es fundamental a la hora de tomar decisiones precisas y rápidas, nobstante también hay que tener en cuenta la capacidad de la base de datos, y una parte relacional en el mismo es necesaria para manejar grandes volúmenes de datos.
 
 ## Escalamiento
 

@@ -8,6 +8,11 @@ El siguiente modelo es un híbrido entre Relacional y Dimensional. El modelo Rel
 
 ### Arquitectura
 ![AWS Arquitectura](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/Documentation/Arquitectura.PNG)
+### Justificación de tecnologías
+
+1. Fuentes:
+- Yahoo Finance es una fuente conocida y confiable para la extracción de datos financieros
+
 
 ### Frecuencia de actualización
 

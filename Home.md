@@ -5,3 +5,4 @@
    - Contiene la información de las fuentes y aplicaciones consideradas para la data
 2. [Explorar y evaluar los datos, EDA](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Paso-2)
    - Contiene EDA que contiene las sugerencias de limpieza
+3. [Definir el modelo de datos]()

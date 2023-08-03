@@ -1,3 +1,4 @@
+- [Regresar](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Home)
 ## Objetivo
 
 El proyecto tiene como objetivo, dar data de trading para propósitos de análisis, esto puede ayudar a tareas de distribución de cartera o tareas de desiciones económicas en torno a los datos arrojados. También se puede usar la data para entrenar modelos o usar algoritmos preexistentes, así pues, el modelo planteado se centra en la rapida consulta de los datos.

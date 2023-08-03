@@ -21,7 +21,7 @@ El siguiente modelo es un híbrido entre Relacional y Dimensional. El modelo Rel
 - RDS es un servicio que tiene gran cohesión con EC2, además el uso de PostgreSQL asegura un gran rendimiento e integridad de los datos.
 
 4. Redshift
-- Es un servicio diseñado para el análisis de grandes volúmenes de datos, y teniendo en cuenta la escalabilidad posterior del proyecto, y el enfoque al análisi del mismo, me pareció una decisión optima.
+- Es un servicio diseñado para el análisis de grandes volúmenes de datos, y teniendo en cuenta la escalabilidad posterior del proyecto, y el enfoque al análisi del mismo, me pareció una decisión óptima.
 
 
 ### Frecuencia de actualización

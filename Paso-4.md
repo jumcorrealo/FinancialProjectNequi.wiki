@@ -14,6 +14,8 @@
 
 ### Control de calidad en Pipeline
 
+- [Logs ETL](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/ETLs/logETLs)
+
 ### Contro lde calidad en los datos
 
 El modelo tiene llaves PK y FK, además los ETLs se encargan de verificar que los datos estén insertándose correctamente con los tipos de datos necesarios.

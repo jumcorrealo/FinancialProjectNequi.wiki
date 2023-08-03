@@ -19,19 +19,19 @@ Un modelo dimensional tiene gran ventaja al momento de realizar consultas, el ti
 
 ### Datos 100x
 1. AWS tiene servicios de escalamiento automático, esto permitiría que los importadores y las ETLs alojadas en EC2 soporten la carga, esto se puede lograr utilizando herramientas de ayuda como Auto Scaling.
-2. Se debe verificar la capacidad de las instancias de EC2 para la carga, en dado caso se debería migrar a instancias más grandes o incluso servicios auto gestionados como AWS Glue que ofrece escalamiento automatizado.
-3. Se debe evaluar si la cantidad de datos es soportada por Postgresql, pues en dado caso se puede usar un servicio más robusto como Amazon Aurora
-4. El uso de Apache Hadoop para el manejo de grandes cantidades de datos también puede ser una buena alternativa
-5. Verificar la alternativa de trabajo con data NoSql
-6. Hay que verificar el costo de la api de YFinance, ya que esta en su capa gratuita no soporta tantos llamados al día
+2. Se debe verificar la capacidad de las instancias de EC2 para la carga, en dado caso se debería migrar a instancias más grandes o incluso, servicios auto gestionados como AWS Glue que ofrece escalamiento automatizado.
+3. Se debe evaluar si la cantidad de datos es soportada por Postgresql, pues en dado caso se puede usar un servicio más robusto como Amazon Aurora.
+4. El uso de Apache Hadoop para el manejo de grandes cantidades de datos también puede ser una buena alternativa.
+5. Verificar la alternativa de trabajo con data NoSql.
+6. Hay que verificar el costo de la api de YFinance, ya que esta en su capa gratuita no soporta tantos llamados al día.
 
 ### Ejecución en ventanas de tiempo específicas
-1. Se puede considerar una ejecución con crontab para los importadores y los ETLs
-2. Otra solución factible es el uso de AWS Data Pipeline o Apache Airflow para gestionar el flujo de trabajo, asegurando así una ejecución oportunda.
+1. Se puede considerar una ejecución con crontab para los importadores y los ETLs.
+2. Otra solución factible es el uso de AWS Data Pipeline o Apache Airflow para gestionar el flujo de trabajo, asegurando así una ejecución oportuna.
 
 ### Acceso por más de 100 usuarios funcionales
 En este caso, el uso de Aurora es más recomendable para el manejo de los datos.
 
 ### Análisis en tiempo real:
-1. Apache tiene herramientas como Apache Kafka para gestionar este tipo de procesamientos, también se pueden realizar con servicios como AWS Kinesis
-2. Se puede incluír teconologías como Apache Spark para generar un streaming de datos en las ETLs
+1. Apache tiene herramientas como Apache Kafka para gestionar este tipo de procesamientos, también se pueden realizar con servicios como AWS Kinesis.
+2. Se puede incluir teconologías como Apache Spark para generar un streaming de datos en las ETLs.

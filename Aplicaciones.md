@@ -10,4 +10,7 @@
 
 5. **Investigación de Eventos Financieros:** Los datos históricos permiten realizar investigaciones sobre eventos específicos, como anuncios de ganancias, cambios regulatorios o eventos macroeconómicos, y evaluar cómo afectaron el mercado y los activos individuales.
 
-### todo esto se puede hacer a partir de una base de datos dimensional, capaz de contestar rápidamente las consultas utilizadas, y que permita ver un aspecto general de los datos.
+Todo esto se puede hacer a partir de una base de datos dimensional, capaz de contestar rápidamente las consultas utilizadas, y que permita ver un aspecto general de los datos.
+
+- [Regresar](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Paso-1)
+- [Home](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Home)

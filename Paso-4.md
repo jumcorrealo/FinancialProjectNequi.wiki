@@ -39,11 +39,8 @@ El modelo tiene llaves PK y FK, además los ETLs se encargan de verificar que lo
    python3 -m unittest testConnection.py
 ```
 
-### Comprobaciones de fuente o conteo
-
 ### Diccionario de datos
 
 - [Diccionario de datos Redshift](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/Documentation/DiccionarioDatosRedshift)
 - [Query para el diccionario de datos](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/Documentation/DiccionarioDatos.ipynb)
 
-### Criterios de reproducibilidad

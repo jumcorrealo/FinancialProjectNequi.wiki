@@ -18,6 +18,7 @@
 - [Logs Imports](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/imports/logimports)
 - [Logs Scripts RDS](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/postgresqlScriptsRDS/logScripts)
 - [Logs Scripts Redshift](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/postgresqlScriptsRedshift)
+- [Logs Test](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/test/logTest)
 
 ### Control de calidad en los datos
 

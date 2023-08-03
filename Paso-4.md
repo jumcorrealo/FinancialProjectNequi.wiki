@@ -18,6 +18,8 @@ El modelo tiene llaves PK y FK, además los ETLs se encargan de verificar que lo
 
 ### Pruebas de unidad
 
-- [Prueba unitaria con pytest]
+- [Prueba unitaria con pytest](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/test/test_unitarysymbols.py)
+```css
+pytest test_unitarysymbols.py ```
 - [Prueba unitaria con unittest]
 

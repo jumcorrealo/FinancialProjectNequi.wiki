@@ -7,5 +7,5 @@
 
 ### Modelos
 
-- [RDS Data Lake]()
+- [RDS Data Lake](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/postgresqlScriptsRDS)
 - [Redshift]()

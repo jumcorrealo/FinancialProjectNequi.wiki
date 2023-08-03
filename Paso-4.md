@@ -25,5 +25,9 @@ El modelo tiene llaves PK y FK, además los ETLs se encargan de verificar que lo
 ```
 
 
-- [Prueba unitaria con unittest]()
+- [Prueba unitaria con unittest](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/test/testConnection.py)
+
+```css
+   python3 -m unittest testConnection.py
+```
 

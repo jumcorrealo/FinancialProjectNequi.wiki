@@ -16,8 +16,9 @@
 
 - [Logs ETL](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/ETLs/logETLs)
 - [Logs Imports](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/imports/logimports)
+- [Logs Scripts RDS](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/postgresqlScriptsRDS/logScripts)
 
-### Contro lde calidad en los datos
+### Control de calidad en los datos
 
 El modelo tiene llaves PK y FK, además los ETLs se encargan de verificar que los datos estén insertándose correctamente con los tipos de datos necesarios.
 

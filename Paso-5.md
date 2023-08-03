@@ -13,7 +13,7 @@ Hay muchas preguntas que se pueden realizar con esta data, algunas de ellas pued
 
 ## Justificación al modelo
 
-Un modelo dimensional tiene gran ventaja al momento de realizar consultas, el tiempo de respuesta en problemas de trading es fundamental a la hora de tomar decisiones precisas y rápidas, nobstante también hay que tener en cuenta la capacidad de la base de datos, y una parte relacional en el mismo es necesaria para manejar grandes volúmenes de datos.
+Un modelo dimensional tiene gran ventaja al momento de realizar consultas, el tiempo de respuesta en problemas de trading es fundamental a la hora de tomar decisiones precisas y rápidas, no obstante también hay que tener en cuenta la capacidad de la base de datos, y una parte relacional en el mismo es necesaria para manejar grandes volúmenes de datos.
 
 ## Escalamiento
 

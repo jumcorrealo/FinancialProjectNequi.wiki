@@ -8,4 +8,16 @@
 ### Modelos
 
 - [RDS Data Lake](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/postgresqlScriptsRDS)
-- [Redshift]()
+- [Redshift](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/postgresqlScriptsRedshift)
+
+### Control de calidad en Pipeline
+
+### Contro lde calidad en los datos
+
+El modelo tiene llaves PK y FK, además los ETLs se encargan de verificar que los datos estén insertándose correctamente con los tipos de datos necesarios.
+
+### Pruebas de unidad
+
+- [Prueba unitaria con pytest]
+- [Prueba unitaria con unittest]
+

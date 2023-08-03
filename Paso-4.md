@@ -17,6 +17,7 @@
 - [Logs ETL](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/ETLs/logETLs)
 - [Logs Imports](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/imports/logimports)
 - [Logs Scripts RDS](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/postgresqlScriptsRDS/logScripts)
+- [Logs Scripts Redshift](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/postgresqlScriptsRedshift)
 
 ### Control de calidad en los datos
 

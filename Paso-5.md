@@ -23,6 +23,7 @@ Un modelo dimensional tiene gran ventaja al momento de realizar consultas, el ti
 3. Se debe evaluar si la cantidad de datos es soportada por Postgresql, pues en dado caso se puede usar un servicio más robusto como Amazon Aurora
 4. El uso de Apache Hadoop para el manejo de grandes cantidades de datos también puede ser una buena alternativa
 5. Verificar la alternativa de trabajo con data NoSql
+6. Hay que verificar el costo de la api de YFinance, ya que esta en su capa gratuita no soporta tantos llamados al día
 
 ### Ejecución en ventanas de tiempo específicas
 1. Se puede considerar una ejecución con crontab para los importadores y los ETLs

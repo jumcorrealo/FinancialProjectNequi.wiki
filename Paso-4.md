@@ -35,4 +35,4 @@ El modelo tiene llaves PK y FK, además los ETLs se encargan de verificar que lo
 
 ### Diccionario de datos
 
-- [Diccionario de datos Redshift]()
+- [Diccionario de datos Redshift](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/Documentation/DiccionarioDatosRedshift)

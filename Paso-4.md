@@ -15,6 +15,7 @@
 ### Control de calidad en Pipeline
 
 - [Logs ETL](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/ETLs/logETLs)
+- [Logs Imports](https://github.com/jumcorrealo/FinancialProjectNequi/tree/main/imports/logimports)
 
 ### Contro lde calidad en los datos
 

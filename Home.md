@@ -2,4 +2,4 @@
 
 ### La siguiente wiki se hizo con el fin de responder a todas las preguntas propuestas para el ejercicio
 
-* [paso 1]{Paso-1}
+* Paso 1: Contiene la información de las fuentes y aplicaciones consideradas para la data

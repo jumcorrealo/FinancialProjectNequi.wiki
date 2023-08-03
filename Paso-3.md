@@ -5,4 +5,4 @@ El siguiente modelo se eligió por la facilidad que plantea en torno a la lectur
 ![Diagrama de flujo](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/Documentation/DER.drawio.png)
 
 ### Arquitectura
-![AWS Arquitectura]()
+![AWS Arquitectura](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/Documentation/Arquitectura.PNG)

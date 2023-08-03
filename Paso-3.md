@@ -1,1 +1,1 @@
-fafa
+![Diagrama de flujo](https://github.com/jumcorrealo/FinancialProjectNequi/blob/main/Documentation/DER.drawio.png)

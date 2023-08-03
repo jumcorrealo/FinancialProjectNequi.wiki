@@ -8,3 +8,6 @@
 
 3. [yfinance (GitHub)](https://github.com/ranaroussi/yfinance)
    - Descripción: `yfinance` es una biblioteca de Python desarrollada por `ranaroussi`, que proporciona una interfaz para interactuar con los datos financieros de Yahoo Finance.
+
+- [Regresar](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Paso-1)
+- [Home](https://github.com/jumcorrealo/FinancialProjectNequi/wiki/Home)
